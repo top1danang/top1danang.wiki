@@ -14,7 +14,7 @@ Xét về ưu điểm, cầm đồ đối với các cá nhân, doanh nghiệp v
 
 Khi có nhu cầu, bạn chỉ cần mang những món đồ có giá trị của bản thân đến tiệm cầm đồ. Các món đồ cần được chứng minh có giá trị, đúng chất lượng.
 
-Tiếp theo, dịch vụ này mang đến sự bảo mật và văn minh cao. **Dịch vụ cầm đồ **từ khi xuất hiện đã cam kết tính bí mật, đảm bảo sự thuận lợi cho khách hàng. Đặc biệt uy tín với những người có nhu cầu giữ bí mật cao, không muốn tiết lộ thông tin.
+Tiếp theo, dịch vụ này mang đến sự bảo mật và văn minh cao. **Dịch vụ cầm đồ** từ khi xuất hiện đã cam kết tính bí mật, đảm bảo sự thuận lợi cho khách hàng. Đặc biệt uy tín với những người có nhu cầu giữ bí mật cao, không muốn tiết lộ thông tin.
 
 Xét về hạn chế, nghề cầm đồ này thường rất khó quản lý và gặp nhiều vấn đề phức tạp.
 
