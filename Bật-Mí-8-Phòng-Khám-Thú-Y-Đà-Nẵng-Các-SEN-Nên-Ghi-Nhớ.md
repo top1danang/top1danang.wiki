@@ -64,7 +64,7 @@ Phòng khám được bố trí khoa học, có khu vực riêng để phẫu th
 
 Điện thoại: 0979387171 – 0762550181
 
-Fanpage: https://www.facebook.com/tonghuongduyen93
+Fanpage:  facebook.com/tonghuongduyen93
 
 Titi Pet Shop là một trong những địa chỉ chăm sóc và chữa bệnh thú cưng uy tín, giá rẻ tại Đà Nẵng. Phòng khám chuyên cung cấp các dịch vụ khám, phẫu thuật, tiêm vacxin cho chó mèo. Với phong cách làm việc chuyên nghiệp, tận tình và nhiệt tình, đội ngũ nhân viên yêu nghề với tay nghề cao, Titi Pet Shop luôn được các khách hàng tin tưởng lựa chọn. Đồng thời, Titi Pet Shop còn là địa chỉ cung cấp các loại thức ăn bổ dưỡng cũng như phụ kiện, quần áo cho chó mèo. Đến với Titi Pet Shop, bạn sẽ cảm thấy hài lòng và ưng ý với các dịch vụ tại đây.
 
@@ -77,7 +77,7 @@ Titi Pet Shop là một trong những địa chỉ chăm sóc và chữa bệnh 
 
 Giờ mở cửa: cả ngày
 
-Website: http://tantienphat.com.vn
+Website: tantienphat.com.vn
 
 Phòng khám Thú Y Tân Tiến Phát là một trong những địa chỉ tại Đà Nẵng cung cấp dịch vụ khám bệnh cho thú cưng tại nhà. Các bác sĩ tại đây đều được đào tạo chính quy bài bản, có nhiều năm kinh nghiệm và đặc biệt là cực kỳ yêu quý chó mèo. Chính vì vậy, khách hàng hoàn toàn có thể yên tâm mang thú cưng của mình đến đây. Những bác sĩ của Tân Tiến Phát luôn làm việc hết mình vì sự khỏe mạnh của bé cưng nhà bạn.
 
@@ -88,7 +88,7 @@ Phòng khám Thú Y Tân Tiến Phát là một trong những địa chỉ tại
 
 Điện thoại: 0236 3 838 030
 
-Fanpage: https://www.facebook.com/phongkhamthuy
+Fanpage:  facebook.com/phongkhamthuy
 
 Phòng khám Thú Y Trường Sơn là một trong những phòng khám thú y uy tín ở Đà Nẵng. Sở hữu trang thiết bị hiện đại, đội ngũ y bác sĩ giỏi, phòng khám nhận khám và điều trị bệnh cho thú cưng như: phẫu thuật sinh sản, triệt sản, phẫu thuật bệnh lý…
 
