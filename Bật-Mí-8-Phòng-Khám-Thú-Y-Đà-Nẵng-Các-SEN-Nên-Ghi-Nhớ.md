@@ -3,7 +3,7 @@ _Khám phá và lưu ngay 8 phòng khám [thú y đà nẵng](https://top1danang
 ## 1. Phòng khám thú y - Bác sĩ Giang Đà Nẵng
 * Địa chỉ: 131 Văn Tiến Dũng, Hòa Xuân, Cẩm Lệ, Đà Nẵng
 
-* Fanpage: https://www.facebook.com/phongkhamthuyvinh
+* Fanpage:  facebook.com/phongkhamthuyvinh
 
 * Điện thoại: 091 925 03 89
 
@@ -24,7 +24,7 @@ Phòng khám thú y Thanh Sơn cũng là một phòng khám thú y Đà Nẵng u
 
 * Điện thoại: 19002100 - 028 7106 9906
 
-* Website: www.petmart.vn
+* Website:  petmart.vn
 
 Pet Mart với tầm nhìn muốn đảm bảo sức khỏe và hạnh phúc cho thú cưng giúp chúng thật sự hiểu rằng chúng đang được yêu thương và an toàn, PetMart tin rằng thú cưng sẽ làm cho con người tốt đẹp hơn, chúng sẽ làm phong phú thêm cho cuộc sống của chúng ta và xây dựng xã hội văn minh, phát triển.
 
@@ -60,7 +60,7 @@ Phòng khám được bố trí khoa học, có khu vực riêng để phẫu th
 
 * Điện thoại: 0979387171 – 0762550181
 
-* Fanpage: https://www.facebook.com/tonghuongduyen93
+* Fanpage:  facebook.com/tonghuongduyen93
 
 Titi Pet Shop là một trong những địa chỉ chăm sóc và chữa bệnh thú cưng uy tín, giá rẻ tại Đà Nẵng. Phòng khám chuyên cung cấp các dịch vụ khám, phẫu thuật, tiêm vacxin cho chó mèo. Với phong cách làm việc chuyên nghiệp, tận tình và nhiệt tình, đội ngũ nhân viên yêu nghề với tay nghề cao, Titi Pet Shop luôn được các khách hàng tin tưởng lựa chọn. 
 
@@ -75,7 +75,7 @@ Titi Pet Shop là một trong những địa chỉ chăm sóc và chữa bệnh 
 
 * Giờ mở cửa: cả ngày
 
-* Website: http://tantienphat.com.vn
+* Website:  tantienphat.com.vn
 
 Phòng khám Thú Y Tân Tiến Phát là một trong những địa chỉ tại Đà Nẵng cung cấp dịch vụ khám bệnh cho thú cưng tại nhà. Các bác sĩ tại đây đều được đào tạo chính quy bài bản, có nhiều năm kinh nghiệm và đặc biệt là cực kỳ yêu quý chó mèo. Chính vì vậy, khách hàng hoàn toàn có thể yên tâm mang thú cưng của mình đến đây. Những bác sĩ của Tân Tiến Phát luôn làm việc hết mình vì sự khỏe mạnh của bé cưng nhà bạn.
 
@@ -84,7 +84,7 @@ Phòng khám Thú Y Tân Tiến Phát là một trong những địa chỉ tại
 
 * Điện thoại: 0236 3 838 030
 
-* Fanpage: https://www.facebook.com/phongkhamthuy
+* Fanpage:  facebook.com/phongkhamthuy
 
 ![](https://top1danang.com/StoreData/images/PageData/phong-kham-thu-cung-da-nang.jpg)
 
