@@ -84,7 +84,7 @@ Tự hào với nhiều năm kinh nghiệm kinh doanh trong lĩnh vực giao nh�
 
 * Hotline: 1900545481
 
-* Website: www.danang.vnpost.vn
+* Website: danang.vnpost.vn
 
 * Email: danang@vnpost.vn
 
