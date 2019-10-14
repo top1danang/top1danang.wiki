@@ -3,7 +3,7 @@ Khám phá ngay [top 8 phòng khám thú y đà nẵng](https://top1danang.com/d
 1. Phòng khám thú y - Bác sĩ Giang Đà Nẵng
 Địa chỉ: 131 Văn Tiến Dũng, Hòa Xuân, Cẩm Lệ, Đà Nẵng
 
-Fanpage: https://www.facebook.com/phongkhamthuyvinh
+Fanpage:  facebook.com/phongkhamthuyvinh
 
 Điện thoại: 091 925 03 89
 
