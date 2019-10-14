@@ -1,4 +1,5 @@
-Trong bài viết hôm nay, Top1danang xin giới thiệu với bạn top 1 [tiệm cầm đồ đà nẵng uy tín](https://top1danang.com/dich-vu/tiem-cam-do-da-nang.html) nhất để bạn có thể tham khảo khi có nhu cầu. Hãy cùng tìm hiểu ngay nhé!
+Trong bài viết hôm nay, Top1danang xin giới thiệu với bạn:
+>>> [Top 1 tiệm cầm đồ đà nẵng uy tín](https://top1danang.com/dich-vu/tiem-cam-do-da-nang.html) nhất để bạn có thể tham khảo khi có nhu cầu. Hãy cùng tìm hiểu ngay nhé!
 
 ## 1. Tiệm Cầm Đồ Kim Ngân Đại Phú – Dịch Vụ Cầm Đồ Đà Nẵng Nhanh Chóng
 
