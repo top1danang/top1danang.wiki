@@ -1,10 +1,10 @@
-_Để giảm bớt nỗi lo vệ snh nhà cửa,nhanh tay bỏ túi ngay Top 10 dịch vụ dọn [vệ sinh công nghiệp Đà Nẵng](https://top1danang.com/dich-vu/ve-sinh-cong-nghiep-da-nang.html) chuyên nghiệp dưới đây nhé. Chắc chắn sẽ giải quyết mọi nỗi lo của bạn._
+_Để giảm bớt nỗi lo vệ sinh nhà cửa,nhanh tay bỏ túi ngay Top 10 dịch vụ dọn [vệ sinh công nghiệp Đà Nẵng](https://top1danang.com/dich-vu/ve-sinh-cong-nghiep-da-nang.html) chuyên nghiệp dưới đây nhé. Chắc chắn sẽ giải quyết mọi nỗi lo của bạn._
 
 ## 1. HasonHygiene - Công ty Vệ Sinh Công Nghiệp Đà Nẵng 
 
 * Địa chỉ: 64 Giang Văn Minh, Hải Châu, Đà Nẵng
 * Điện thoại: 0901.175.116
-* Website: www.congtyvesinhdanang.com
+* Website: congtyvesinhdanang.com
 
 HasonHygiene  - Dịch vụ vệ sinh công nghiệp Đà Nẵng chất lượng – toàn diện – uy tín tại dành cho mọi người. Với phương châm làm việc vì khách hàng, dù bạn có thu nhập cao hay thấp, ở biệt thự hay nhà cấp 4,…cũng sẵn sàng phục vụ căn nhà của bạn. HasonHygiene không ngừng cải tiến để đưa ra các giải pháp làm sạch chuyên nghiệp cùng các dịch vụ chu đáo nhất. Công ty ưu tiên đầu tư mạnh mẽ vào yếu tố con người – máy móc – hóa chất đảm bảo an toàn. Quy trình làm sạch khép kín tiết kiệm thời gian, tiền bạc cho khách hàng. Sẵn sàng đáp ứng và giải quyết nhanh chóng mọi yêu cầu của khách hàng.
 ![](https://top1danang.com/StoreData/images/PageData/ve-sinh-cong-nghiep-da-nang-HasonHygiene.jpg)
@@ -41,7 +41,7 @@ Dịch vụ vệ sinh Clean House với phương châm “chuyên nghiệp – u
 
 * Địa chỉ: Số 39 Ngô Xuân Thu, Liên Chiểu, Đà Nẵng
 * Điện thoại: 02363.730033 – 02363.770033
-* Website: http://truongxanhdana.com
+* Website: truongxanhdana.com
 
 Với ý nghĩa "CHUNG MỘT NIỀM VUI", công ty cổ phần dịch vụ Trường Xanh chuyên cung cấp dịch vụ vệ sinh công nghiệp ở nhiều lĩnh vực khác nhau như: Cao ốc, văn phòng, bệnh viện trường học, tổng dọn vệ sinh cho các công trình sau xây dựng… Cùng với đội ngũ cán bộ công nhân chuyên nghiệp nhiều kinh nghiệm, có tư cách đạo đức, trung thực, trách nhiệm cao…Trường Xanh luôn mong muốn có thể chung tay tạo nên một môi trường sạch sẽ và niềm vui cho khách hàng. 
 ![](https://top1danang.com/StoreData/images/PageData/dich-vu-ve-sinh-truong-xanh.jpg)
@@ -95,7 +95,7 @@ Với dịch vụ dọn vệ sinh Đà Nẵng, công ty MTV BaClean chuyên cung
 
 * Địa chỉ: 54 Lê Cơ, Hải Châu, Đà Nẵng
 * Điện thoại: 0908.241.555
-* Website: www.novoking.vn
+* Website: novoking.vn
 
 Với máy móc hiện đại, đội ngũ nhân viên tận tâm, giá cả hợp lý… Novoking luôn tự hào là đơn vị vệ sinh được đánh giá uy tín, chuyên nghiệp hàng đầu tại Đà Nẵng.
 
