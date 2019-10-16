@@ -1,5 +1,5 @@
 Mì quảng là món ngon bạn nhất định phải thử một lần khi có dịp đến với Đà Nẵng. Còn chần chừ gì nữa mà không lưu lại ngay: 
->>> [Top 10 quán mì quảng Đà Nẵng Ngon Nhứt Nách](https://top1danang.com/am-thuc/mi-quang-da-nang.html)
+>>> [Top 10 quán mì quảng Đà Nẵng Ngon Nhứt Vách](https://top1danang.com/am-thuc/mi-quang-da-nang.html)
 
 ## 1. Quán Mì Quảng Bà Mua Đà Nẵng
 * Cơ sở chính: 95A Nguyễn Tri Phương, TP. Đà Nẵng (gần sân bay quốc tế)
