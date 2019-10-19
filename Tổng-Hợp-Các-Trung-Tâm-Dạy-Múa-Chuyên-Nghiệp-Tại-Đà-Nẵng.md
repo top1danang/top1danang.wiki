@@ -1,5 +1,5 @@
 Nhu cầu học múa ngày càng tăng cao và cũng với nhiều trung tâm dạy múa ra đời. Nếu bạn muốn tìm một địa chỉ uy tín để đáp ưng nhu cầu cảu mình thì hãy tham khảo ngay:
->>> [Danh sách các trung tâm dạy múa uy tín](https://top1danang.com/giao-duc/day-mua.html)
+>>> [Danh sách các trung tâm dạy múa uy tín hàng đầu tại Đà Nẵng](https://top1danang.com/giao-duc/day-mua.html)
 
 ## 1. Trung Tâm Năng Khiếu Hoa Anh – Trung Tâm Dạy Múa Chất Lượng Tại Đà Nẵng
 * Địa chỉ:  87/11 Nguyễn Văn Linh, Q. Hải Châu, Đà Nẵng
