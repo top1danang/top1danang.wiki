@@ -105,7 +105,7 @@ Khách sạn Gold Summer cung cấp một nơi nghỉ dưỡng tiện nghi với
 
 * Facebook: facebook.com/SeaCastleHotel1
 
-✔ Sea Castle Hotel là khách sạn cao cấp đường Hồ Nghinh Đà Nẵng. Kết cấu với 09 tầng, 22 phòng ngủ rất phong cách, độc đáo và tiện nghi đạt chuẩn khách sạn 2 sao. Khách sạn có 4 loại phòng phục vụ cho những nhu cầu khác nhau của du khách gồm: Standard, Superior City View, Deluxe Sea View, Sea Castle Suites. 
+✔ Sea Castle Hotel là [khách sạn cao cấp đường Hồ Nghinh Đà Nẵng](https://twitter.com/top1danang/status/1186217128052973568). Kết cấu với 09 tầng, 22 phòng ngủ rất phong cách, độc đáo và tiện nghi đạt chuẩn khách sạn 2 sao. Khách sạn có 4 loại phòng phục vụ cho những nhu cầu khác nhau của du khách gồm: Standard, Superior City View, Deluxe Sea View, Sea Castle Suites. 
 
 Với vị trí thuận lợi, từ đây du khách có thể dễ dàng di chuyển đến các địa điểm tham quan, vui chơi tại thành phố Đà Nẵng. Khách sạn cách sân bay quốc tế Đà Nẵng 5,4km. Cách sông Hàn chỉ có 1,8 km. Và chỉ mất 2 phút đi bộ để đến biển Phạm Văn Đồng. Sea Castle Hotel hứa hẹn mang lại cho bạn một điểm lưu trú chất lượng khi đến với Đà Nẵng.
 
