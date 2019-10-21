@@ -1,4 +1,4 @@
-Du lịch Đà Nẵng, bạn cần phải tìm cho mình một địa điểm dừng chân phù hợp để thuận tiện nhất cho hành trình khám phá của mình. Hãy cùng tìm hiểu ngay [các khách sạn 2 sao Đà Nẵng giá tốt](https://top1danang.com/luu-tru/khach-san-2-sao-gan-bien-da-nang.html) được liệt kê dưới đây nhé. Biết đâu bạn sẽ chọn được một nơi phù hợp với mình thì sao nào.
+Du lịch Đà Nẵng, bạn cần phải tìm cho mình một địa điểm dừng chân phù hợp để thuận tiện nhất cho hành trình khám phá của mình. Hãy cùng tìm hiểu ngay [các khách sạn 2 sao Đà Nẵng giá tốt](https://github.com/top1danang/top1danang/wiki/Tham-Kh%E1%BA%A3o-C%C3%A1c-Kh%C3%A1ch-S%E1%BA%A1n-2-Sao-G%E1%BA%A7n-Bi%E1%BB%83n-T%E1%BA%A1i-%C4%90%C3%A0-N%E1%BA%B5ng-Gi%C3%A1-T%E1%BB%91t) được liệt kê dưới đây nhé. Biết đâu bạn sẽ chọn được một nơi phù hợp với mình thì sao nào.
 
 ## 1. Khách Sạn Green House Hotel – Khách Sạn 2 Sao Tại Đà Nẵng Giá Rẻ
 * Địa chỉ: 22-24 Đường Hà Chương, Phường Phước Mỹ, Quận Sơn Trà, TP. Đà Nẵng
