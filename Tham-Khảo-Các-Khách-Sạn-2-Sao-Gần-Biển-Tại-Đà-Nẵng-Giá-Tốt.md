@@ -139,4 +139,4 @@ Tại Thanh Hoang Chau Hotel, dịch vụ lưu trú hoàn hảo và thiết bị
 
 Khách sạn được xây dựng với 25 phòng có không gian hoàn toàn yên bình và thư giãn. Đặc biệt, đến với Thanh Hoang Chau Hotel, bạn sẽ thấy thoải mái khi sử dụng các tiện nghi giải trí ở đây như bồn tắm nước nóng, phòng sauna, phòng tắm hơi. Hãy đến để tận hưởng dịch vụ và vị trí tuyệt vời tại Thanh Hoang Chau Hotel.
 
-Trên đây là danh sách những khách sạn 2 sao Đà Nẵng với vị trí gần biển Mỹ Khê xinh đẹp. Lưu lại ngay và tìm cho mình một địa điểm dừng chân phù hợp cho chuyến du lịch của mình thêm trọn vẹn nhé. Chúc bạn sẽ có một kỳ nghỉ tuyệt vời!
+Trên đây là danh sách những [khách sạn 2 sao Đà Nẵng gần biển Mỹ Khê xinh đẹp](https://twitter.com/top1danang/status/1186198841738973189). Lưu lại ngay và tìm cho mình một địa điểm dừng chân phù hợp cho chuyến du lịch của mình thêm trọn vẹn nhé. Chúc bạn sẽ có một kỳ nghỉ tuyệt vời!
