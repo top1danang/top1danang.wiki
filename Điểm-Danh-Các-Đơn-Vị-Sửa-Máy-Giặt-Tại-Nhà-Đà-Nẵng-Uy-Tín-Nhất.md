@@ -26,7 +26,7 @@ Máy giặt là một trợ thủ đắc lực cho các chị em nội trợ, nh
 * Email: vanphu2402@gmail.com
 * Website: diennuocdienlanhdanang.vn
 
-Công ty TNHH Dịch vụ Trường Phát chuyên cung cấp dịch vụ [sửa chữa máy giặt tại nhà đà nẵng nhanh chóng](https://twitter.com/top1danang/status/1187654757860564992). Đây là địa chỉ chuyên cung cấp và sửa chữa các sản phẩm về điện lạnh như máy lạnh, máy giặt , tủ lạnh, máy nước nóng … 
+ Trường Phát là công ty chuyên cung cấp dịch vụ [sửa chữa máy giặt tại nhà đà nẵng nhanh chóng](https://twitter.com/top1danang/status/1187654757860564992). Đây là địa chỉ chuyên cung cấp và sửa chữa các sản phẩm về điện lạnh như máy lạnh, máy giặt , tủ lạnh, máy nước nóng … 
 
 ✔ Một trong những ưu điểm giúp Trường Phát là một địa chỉ uy tín được nhiều khách hàng tin tưởng lựa chọn chính là bởi đội ngũ nhân viên chuyên nghiệp với nhiều năm kinh nghiệm sửa chữa máy giặt tại nhà một cách nhanh chóng. Khi máy giặt nhà bạn gặp vấn đề hư hỏng, chỉ cần một cuộc điện thoại, nhân viên của Trường Phát sẽ đến tận nhà ngay sau khi tiếp nhận không quá 15 phút.
 
